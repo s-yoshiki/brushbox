@@ -18,3 +18,5 @@
 .title:hover {
   color: blue;
 }
+@reference "tailwindcss";
+
