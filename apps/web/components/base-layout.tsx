@@ -1,9 +1,6 @@
-import getConfig from 'next/config';
 import { ReactNode } from 'react';
 import Footer from './footer';
 import Header from './header';
-
-const { siteMetaData, basePath } = getConfig().publicRuntimeConfig;
 
 const siteName = 'BrashBox'
 
