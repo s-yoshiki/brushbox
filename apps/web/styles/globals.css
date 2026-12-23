@@ -4,9 +4,7 @@
   --tokunou-grade-bad-bg: #F33;
 }
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 /**
  * @see https://stackoverflow.com/questions/74980740/html2canvas-shifting-text-downwards
